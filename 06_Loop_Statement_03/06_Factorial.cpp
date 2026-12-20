@@ -9,6 +9,6 @@ int main()
     {
         fact = fact*i;
     }
-    cout<<"The factorial of the Number is : n"<<fact;
+    cout<<"The factorial of the Number is : "<<fact;
     return 0;
 }
