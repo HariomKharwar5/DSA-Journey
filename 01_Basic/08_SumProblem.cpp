@@ -1,0 +1,14 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+    int x,y,sum;
+    cout<<"Enter the value of x : ";
+    cin>>x;
+    cout<<"Enter the value of y : ";
+    cin>>y;
+    sum = x + y;
+    cout<<"The Sum is : "<<sum;
+    return 0;
+}
+//only $ and _ are allowed in variable.
