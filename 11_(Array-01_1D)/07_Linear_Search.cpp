@@ -21,21 +21,23 @@ int main()
     cout << "Enter the Element to Search: ";
     cin >> x;
 
-    bool found = false;
+    bool found = false; // false -> not present.
 
     for(int i = 0; i < n; i++)
     {
         if(arr[i] == x)
         {
-            cout << "Element is present at idx: " << i << endl;
             found = true;
-            break;
         }
     }
 
-    if(!found)
+    if(found==true)
     {
-        cout << "Invalid Number Entered.";
+        cout << "Element found";
+    }
+    else
+    {
+        cout<<"Element not found";
     }
 
     return 0;
