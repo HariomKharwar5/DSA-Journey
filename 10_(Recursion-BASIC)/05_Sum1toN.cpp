@@ -1,3 +1,4 @@
+
 //print sum from 1 to n (Parametrised).
 #include <iostream>
 int sumToN(int n) {

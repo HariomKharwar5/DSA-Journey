@@ -1,11 +1,11 @@
-//PRINTING 1 TP 10.
+ //PRINTING N To 1
 #include<iostream>
 using namespace std;
 void print(int n)
 {
-    if(n==0) return;//base call.
-    print(n-1);//call.
-    cout<<n<<" ";//work.
+    if(n==0) return;
+    cout<<n<<" " ;//work
+    print(n-1);// Call
     
 }
 int main()
