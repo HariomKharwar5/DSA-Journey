@@ -1,4 +1,4 @@
-
+ 
  //functions...
 //to tackle repitition
 //there are certain piece of code that we repeat .
