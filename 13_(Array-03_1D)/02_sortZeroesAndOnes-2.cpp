@@ -1,6 +1,7 @@
 #include<iostream>
 #include<vector>
 using namespace std;
+// in one pass
 void sort02(vector<int>& v)
 {
     int n = v.size();
