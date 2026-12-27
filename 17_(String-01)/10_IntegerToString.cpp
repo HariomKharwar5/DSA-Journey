@@ -5,7 +5,8 @@ using namespace std;
 int main()
 {
     int x = 123456789;
-    string s = to_string(x);
+    //typecaste is not working here
+    string s = to_string(x);//convert integer to string;
     cout<<s<<endl;
 
     cout<<"Number of digits :"<<s.length();
