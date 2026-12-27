@@ -19,7 +19,7 @@ int main()
 
     string str = "string";
     cout<<str<<endl;
-    str = str + "hariom"; // last mein hariom add kr dega....
+    str = str + "hariom"; // last mein hariom add kr dega....(PLUS OPERATOR)
     cout<<str<<endl;
     str = "hariom" + str ; // starting  mein hariom add kr dega....
     // cout<<str<<endl;
