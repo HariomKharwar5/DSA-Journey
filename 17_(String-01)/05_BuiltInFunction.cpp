@@ -9,7 +9,7 @@ int main()
 
     // string str = "string";
     // cout<<str<<endl;
-    // str.push_back('h');
+    // str.push_back('h');//kewal character ko he add kara saktey hai na ki string ko
     // str.push_back('s');
 
     // cout<<str<<endl;
@@ -22,6 +22,6 @@ int main()
     str = str + "hariom"; // last mein hariom add kr dega....
     cout<<str<<endl;
     str = "hariom" + str ; // starting  mein hariom add kr dega....
-    
+    // cout<<str<<endl;
 
 }

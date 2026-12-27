@@ -9,7 +9,7 @@ int main()
     // string str = "hariom";
     // cout<<str<<endl;
     // str[2]='d';
-    // cout<<str;
+    // cout<<str;//hadiom
     
 
     string str;
