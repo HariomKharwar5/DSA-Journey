@@ -5,7 +5,7 @@ using namespace std;
 
 int main()
 {
-    // ASCII value of the capital letters is smaller that is why its stay at the beginning...
+    // ASCII value of the capital letters is smaller that is why they stay at the beginning...
     string s;
 
     cout << "Enter the String: ";
